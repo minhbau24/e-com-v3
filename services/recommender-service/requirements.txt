@@ -1,0 +1,12 @@
+# PyTorch CPU-only version
+# Install with: pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cpu
+
+Django==4.2.0
+djangorestframework==3.14.0
+django-cors-headers==4.0.0
+mysqlclient==2.2.0
+torch==2.1.0
+numpy==1.24.3
+python-dotenv==1.0.0
+gunicorn==21.2.0
+neo4j==5.14.0
